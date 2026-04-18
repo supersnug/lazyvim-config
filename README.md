@@ -1,4 +1,2 @@
-# 💤 LazyVim
-
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+# 💤 My LazyVim config!
+This config is for LazyVim. (not related to hackulean) The config has my plugins for syncing across devices
